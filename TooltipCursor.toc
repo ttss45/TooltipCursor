@@ -1,0 +1,8 @@
+## Interface: 50504
+## Title: Tooltip Cursor
+## Notes: Anchors the standard game tooltip to the mouse cursor.
+## Author: Vanillahype
+## Version: 1.0.0
+## SavedVariables: TooltipCursorDB
+
+TooltipCursor.lua
