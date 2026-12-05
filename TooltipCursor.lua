@@ -1,4 +1,4 @@
-local addonName = ...
+local addonName, ns = ...
 
 hooksecurefunc("GameTooltip_SetDefaultAnchor", function(tooltip, parent)
     if TooltipCursorDB and TooltipCursorDB.enabled then
@@ -98,6 +98,7 @@ eventFrame:SetScript("OnEvent", function(_, _, loadedAddonName)
         GameTooltip:SetOwner(button, "ANCHOR_LEFT")
         GameTooltip:SetText("Tooltip Cursor")
         GameTooltip:AddLine(TooltipCursorDB.enabled and "Enabled" or "Disabled", 1, 1, 1)
+        if ns.KillSummary then GameTooltip:AddLine(ns.KillSummary(), 1, 0.82, 0) end
         GameTooltip:AddLine("Click to toggle", 0.6, 0.6, 0.6)
         GameTooltip:AddLine("Drag to move", 0.6, 0.6, 0.6)
         GameTooltip:Show()
