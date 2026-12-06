@@ -1,5 +1,5 @@
 -- Tooltip Cursor: a small kill counter. Counts the mobs you and your group kill, per kind of mob,
--- and adds "Kill Count  42 kills" to the mob's tooltip.
+-- and adds "Kill Count:  42 kills" to the mob's tooltip.
 --
 -- The combat log is closed to addons on this client, so kills come from the PARTY_KILL event
 -- (attacker GUID, target GUID), which fires when you, your pet or a group member kills a unit.
@@ -81,7 +81,7 @@ local function addLines(tooltip, data)
     end
     local n = Kills:Count(Kills.NpcID(guid))
     if n > 0 then
-        tooltip:AddDoubleLine("Kill Count", kills(n), LABEL[1], LABEL[2], LABEL[3], 1, 1, 1)
+        tooltip:AddDoubleLine("Kill Count:", kills(n), LABEL[1], LABEL[2], LABEL[3], 1, 1, 1)
     end
 end
 

@@ -8,7 +8,7 @@ A lightweight World of Warcraft addon that anchors the standard game tooltip to 
 - Minimap button with a one-click Enabled/Disabled toggle
 - Draggable minimap button that supports round, square, and shaped minimaps
 - Toggle state and button position persist between sessions
-- Kill counter: mob tooltips show how many of that mob you and your group have killed ("Kill Count  42 kills"), and the minimap button shows your total. Kills inside dungeons and raids can't be counted, because the game hides which mob died there.
+- Kill counter: mob tooltips show how many of that mob you and your group have killed ("Kill Count:  42 kills"), and the minimap button shows your total. Kills inside dungeons and raids can't be counted, because the game hides which mob died there.
 - No libraries, no settings panel, and no background processing
 
 ## Installation

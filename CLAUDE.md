@@ -12,7 +12,7 @@
   `F:\Blizzard Games\World of Warcraft\_forever_\Interface\AddOns\TooltipCursor`.
 - `TooltipCursor.lua`: anchors the tooltip to the cursor; minimap button with an on/off toggle.
 - `Kills.lua`: kill counter. Counts from `PARTY_KILL` (mine, my pet's and my group's, once per corpse).
-  Mob tooltips show "Kill Count  N kills"; the minimap button shows the total.
+  Mob tooltips show "Kill Count:  N kills"; the minimap button shows the total.
   Kills inside dungeons and raids can't be counted, because the game hides which mob died there.
   On first login it imports kills previously counted by Forever Ledger.
 - No automated tests; changes are verified in game.
